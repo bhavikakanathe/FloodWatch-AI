@@ -1,0 +1,12 @@
+.env
+credentials.json
+service-account.json
+gee-service-account.json
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
+
+outputs/

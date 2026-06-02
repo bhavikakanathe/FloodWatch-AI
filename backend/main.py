@@ -210,9 +210,9 @@ async def scheduler_status():
     return JSONResponse(content=get_scheduler_status())
 
 
-# ---------------------------------------------------------------------- #
+
 # Static file serving
-# ---------------------------------------------------------------------- #
+
 @app.get("/styles.css")
 async def styles():
     return FileResponse(os.path.join(frontend_dir, 'styles.css'))
