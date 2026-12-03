@@ -6,6 +6,12 @@ FloodWatch AI is a satellite-based flood detection and monitoring system designe
 
 The system combines dual water indices (NDWI and MNDWI), a triple-layer permanent water filtering mechanism, flood severity classification, interactive geospatial visualization, and automated reporting to support flood analysis and disaster management.
 
+## 🔗 Live Application
+
+**Live Demo:** https://floodwatchai.onrender.com
+
+Explore the application to view satellite-based flood analysis, interactive flood maps, severity classification, and visualization features.
+
 ---
 
 ## 📌 Table of Contents
@@ -21,13 +27,11 @@ The system combines dual water indices (NDWI and MNDWI), a triple-layer permanen
 - [Flood Severity Classification](#-flood-severity-classification)
 - [System Architecture](#-system-architecture)
 - [Technology Stack](#-technology-stack)
-- [Project Structure](#-project-structure)
 - [Installation and Setup](#-installation-and-setup)
 - [How to Use](#-how-to-use)
 - [Testing and Results](#-testing-and-results)
 - [Applications](#-applications)
 - [Future Scope](#-future-scope)
-- [Project Team](#-project-team)
 - [References](#-references)
 
 ---
@@ -94,7 +98,8 @@ Existing flood monitoring approaches face several challenges:
 
 ### 4. Flood Severity Classification
 
-Automatically categorizes detected flooding into:
+Categorizes detected flooding into five levels:
+
 - NONE
 - LOW
 - MEDIUM
@@ -341,7 +346,6 @@ FloodWatch AI consists of multiple integrated subsystems:
 | APScheduler | Automated scheduling |
 | Gmail SMTP | Email reporting and alerts |
 | Render | Cloud deployment |
-| GitHub | Version control |
 
 ---
 
@@ -358,13 +362,12 @@ FloodWatch-AI/
 ├── scheduler.py
 │
 ├── README.md
-│
 ├── requirements.txt
 │
 └── Other application modules and assets
 ```
 
-*Note: This is a simplified overview of the documented components. Update the structure to match the actual files and folders in your GitHub repository.*
+*Note: This is a simplified overview of the documented components. Update the structure to match the actual files and folders in the project.*
 
 ---
 
@@ -378,19 +381,11 @@ FloodWatch-AI/
 - Internet connection
 - Required Python dependencies
 
-### Step 1: Clone the Repository
+### Step 1: Clone the Project
 
-```bash
-git clone https://github.com/bhavikakanathe/FloodWatch-AI.git
-```
+Obtain the project source code and navigate to its root directory.
 
-### Step 2: Navigate to the Project Directory
-
-```bash
-cd FloodWatch-AI
-```
-
-### Step 3: Create a Virtual Environment
+### Step 2: Create a Virtual Environment
 
 ```bash
 python -m venv venv
@@ -408,25 +403,25 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### Step 4: Install Dependencies
+### Step 3: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 5: Configure Google Earth Engine
+### Step 4: Configure Google Earth Engine
 
 Configure Google Earth Engine authentication and ensure that the required Earth Engine project access is available.
 
-### Step 6: Configure Email Settings
+### Step 5: Configure Email Settings
 
 For automated email reporting, configure the required Gmail SMTP credentials securely.
 
-Do not commit passwords, app passwords, API keys, or other secrets to GitHub.
+Do not commit passwords, app passwords, API keys, or other secrets to public repositories.
 
-### Step 7: Run the Application
+### Step 6: Run the Application
 
-Use the actual FastAPI application entry point configured in the repository.
+Use the actual FastAPI application entry point configured in the project.
 
 For example, if the FastAPI instance is named `app` inside `main.py`:
 
@@ -438,7 +433,7 @@ uvicorn main:app --reload
 
 ## 🖥️ How to Use
 
-1. Open the FloodWatch AI web application.
+1. Open the [FloodWatch AI Live Application](https://floodwatchai.onrender.com).
 2. Select a city or enter a geographical location.
 3. Choose the baseline date range.
 4. Choose the current date range.
@@ -486,8 +481,6 @@ The report also documents successful testing of the API endpoints, map generatio
 
 ## 🌱 Applications
 
-FloodWatch AI has potential applications in:
-
 ### 1. Disaster Management
 - Flood extent mapping.
 - Emergency response planning.
@@ -533,34 +526,9 @@ These are proposed improvements and not claims about currently implemented funct
 
 ---
 
-## 👥 Project Team
-
-**Academic Minor Project – Session 2025–2026**
-
-Department of Computer Science and Engineering
-
-Prestige Institute of Engineering, Management and Research, Indore
-
-TEAM MEMBERS:
-- Bhavika Kanathe
-- Aabha Shukla
-- Dhairya Sen
-- Dhruv Chaurasia
-
-**Project Guide:** Prof. Avijeet Vyas
-
----
-
 ## 📚 References
 
 1. McFeeters, S. K. (1996) – The use of the Normalized Difference Water Index (NDWI) in the delineation of open water features.
 2. Xu, H. (2006) – Modification of the Normalized Difference Water Index (MNDWI) to enhance open water features in remotely sensed imagery.
 3. Pekel, J-F. et al. (2016) – High-resolution mapping of global surface water and its long-term changes.
-4. Gorelick, N. et al. (2017) – Google Earth Engine: Planetary-scale geospatial analysis for everyone.
-5. Google Earth Engine Documentation.
-6. Sentinel-2 Multispectral Instrument Documentation.
-7. JRC Global Surface Water Dataset.
-
----
-
-**FloodWatch AI – Transforming Satellite Data into Actionable Flood Intelligence.** 🌊
+4. Gorelick, N. et al. (2017) – Google Earth Engine
